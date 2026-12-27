@@ -12,11 +12,13 @@ A practical guide to creating an Android signing keystore, getting SHA-1 / SHA-2
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 ![Contributions](https://img.shields.io/badge/Contributions-Welcome-brightgreen)
 [![dev.to](https://img.shields.io/badge/dev.to-Read%20the%20blog-0A0A0A?logo=devdotto&logoColor=white)](https://dev.to/mohit-siddhapura/how-to-create-an-android-keystore-get-sha-1sha-256-macos-linux-windows-2g9l)
+[![Medium](https://img.shields.io/badge/Medium-Read%20the%20blog-000000?logo=medium&logoColor=white)](https://medium.com/@mohit-siddhapura/how-to-create-an-android-keystore-get-sha-1-sha-256-macos-linux-windows-4e79fa5e4304)
 
 Works for native Android (Kotlin/Java), Flutter and React Native projects.
 
-> 📖 **Prefer reading it as a blog post?** This guide is also published on dev.to:
-> [How to Create an Android Keystore & Get SHA-1/SHA-256 (macOS, Linux & Windows)](https://dev.to/mohit-siddhapura/how-to-create-an-android-keystore-get-sha-1sha-256-macos-linux-windows-2g9l)
+> 📖 **Prefer reading it as a blog post?** This guide is also published on:
+> - [dev.to](https://dev.to/mohit-siddhapura/how-to-create-an-android-keystore-get-sha-1sha-256-macos-linux-windows-2g9l)
+> - [Medium](https://medium.com/@mohit-siddhapura/how-to-create-an-android-keystore-get-sha-1-sha-256-macos-linux-windows-4e79fa5e4304)
 
 ---
 
